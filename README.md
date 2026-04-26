@@ -1,3 +1,32 @@
+npm install 
+mongo URI 
+npm start , npm run dev (B)
+same F
+git init (R)
+git remoteadd origin "limk"
+git add .
+git commit -m ""
+git branch -m main 
+git checkout main
+ git push -u origin mian 
+
+ fatal, git fetch --all
+ 
+mongo check
+  verecel 
+  render
+
+  change feilds 
+  run kara
+  push karala 
+  vercel 
+  render
+
+  
+  
+
+
+
 # MERN Student Manager — Lab Test 4 (Vite)
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-black?logo=vercel)](https://your-vercel-url.vercel.app)
