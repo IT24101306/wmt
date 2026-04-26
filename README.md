@@ -11,7 +11,10 @@ git checkout main
  git push -u origin mian 
 
  fatal, git fetch --all
- 
+
+
+
+ (npm install mongoose@latest||| npm install -D nodemon||    npm install express mongoose cors dotenv|||   npm create-react-app   ||   npm install axios)
 mongo check
   verecel 
   render
